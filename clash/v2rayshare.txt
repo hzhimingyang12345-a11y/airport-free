@@ -1,1 +1,1 @@
-未获取到到节点，错误代码：404 Client Error: Not Found for url: https://static.v2rayshare.net/2027/01/20270101.yaml
+未获取到到节点，错误代码：404 Client Error: Not Found for url: https://static.v2rayshare.net/2027/01/20270102.yaml
